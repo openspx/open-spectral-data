@@ -25,10 +25,10 @@ AGENTS.md                     This file
 pyproject.toml                uv project: requires-python >=3.11, PyYAML
 uv.lock                       Locked tooling dependencies; run scripts with uv run
 .github/
-  CODEOWNERS                  Code owner for the shared contract and root docs
+  CODEOWNERS                  Code owner for the shared contract, CI workflows and root docs
   PULL_REQUEST_TEMPLATE.md    Pull request checklist: scope, evidence, verification
   workflows/
-    validate-records.yml      CI: validates records, checks stale pages and PR shape
+    validate-records.yml      CI: validates records and PR shape; regenerates pages on main
 scripts/
   build_indexes.py            Regenerates datasets/README.md and datasets/index/**
   validate_records.py         Validates records and checks the generated pages
@@ -95,12 +95,13 @@ independent access route or it stays in the parent.
    Quality and caveats, Cross-references). Many existing records are terser — a single
    `# Title` plus prose. Match the spec for new work; do not restructure unrelated
    records.
-6. **Regenerate the indexes.** Index pages are generated from front matter; do not
-   hand-edit `datasets/README.md` or any page under `datasets/index/`. Run
-   `uv run scripts/build_indexes.py` and commit its output.
+6. **Leave the indexes alone.** Index pages are generated from front matter on
+   `main` after merge; do not hand-edit `datasets/README.md` or any page under
+   `datasets/index/`, and do not commit them. To preview locally, run
+   `uv run scripts/build_indexes.py` and discard the output.
 7. **Update relationships.** If the record is a child or parent, edit the other side
    so `part_of`/`children` stay reciprocal, and add a `related` link where useful.
-8. **Validate before finishing.** Run `uv run scripts/validate_records.py`; it enforces:
+8. **Validate before finishing.** Run `uv run scripts/validate_records.py --records-only`; it enforces:
    - front matter parses as YAML and satisfies §6 (required keys, enums, `id`/`domains`
      patterns, ISO dates, bare DOI without `https://doi.org/`);
    - `domains` is non-empty, duplicate-free, and every entry exists in
@@ -108,7 +109,6 @@ independent access route or it stays in the parent.
    - `spectral_units` equals the set of `unit` values in `spectral_coverage`;
    - every relative Markdown link resolves;
    - one H1 per record file;
-   - regenerating the indexes (`uv run scripts/build_indexes.py`) leaves no diff;
    - `git diff --check` is clean.
 
 ## Honesty rules
@@ -145,17 +145,17 @@ These come from the spec; follow them rather than inventing precision.
   is a deliberate contract change, in its own commit.
 - **Code ownership.** `.github/CODEOWNERS` names the code owner for the shared
   contract (`datasets/controlled-vocab.yaml`, `datasets/RECORD-FORMAT.md`,
-  `scripts/`) and the repository's own contributor documentation (`README.md`,
-  `CONTRIBUTING.md`, `AGENTS.md`). Changes to those paths require code-owner
-  review, and must start with an approved GitHub issue describing the change: do
-  not open a pull request that edits them without a linked, approved issue.
+  `scripts/`), the CI workflows (`.github/workflows/`) and the repository's own
+  contributor documentation (`README.md`, `CONTRIBUTING.md`, `AGENTS.md`).
+  Changes to those paths require code-owner review, and must start with an
+  approved GitHub issue describing the change: do not open a pull request that
+  edits them without a linked, approved issue.
 - **Review load.** Keep each pull request reviewable in one sitting: at most 20
   records and under ~500 changed lines excluding generated pages. Do a contract
-  change, a record deletion, and a refactor each in its own pull request.
-  Regenerate the generated pages in their own commit, never in a commit that
-  touches records, the contract or root docs.
+  change, a record deletion, and a refactor each in its own pull request. Do not
+  commit generated pages: `main` regenerates them after merge.
 - **Commit grouping.** One concern per commit: pure `git mv` moves separate from
-  content edits; record changes separate from index/doc regeneration; unrelated
+  content edits; record changes separate from documentation changes; unrelated
   whitespace or config changes separate again. Do not bundle `.documents/`,
   `.screenshots/` or stray `.DS_Store` files.
 - **Commit messages.** Imperative, scoped subjects, e.g.
