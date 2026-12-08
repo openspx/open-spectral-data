@@ -24,9 +24,9 @@ datasets/controlled-vocab.yaml   @zefangshen
 datasets/RECORD-FORMAT.md        @zefangshen
 scripts/                         @zefangshen
 
-# CI workflows. The GitHub Actions app can bypass the `main` ruleset to push the
-# regeneration commit, so this entry is what keeps workflow changes code-owner
-# reviewed.
+# CI workflows. The `openspx-index` GitHub App is the bypass actor for the
+# regeneration commit, and it has no `Workflows` permission, so workflow changes
+# still go through code-owner-reviewed pull requests.
 .github/workflows/               @zefangshen
 
 # Repository documentation (leading slash anchors to the repository root, so the
