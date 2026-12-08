@@ -2,7 +2,7 @@
 
 # Soil science and digital soil mapping
 
-23 record(s); 23 list this as the lead domain.
+25 record(s); 25 list this as the lead domain.
 
 Schema: [RECORD-FORMAT.md](../../RECORD-FORMAT.md) · Vocabulary: [controlled-vocab.yaml](../../controlled-vocab.yaml) · All records: [all.md](../all.md)
 
@@ -22,6 +22,7 @@ Schema: [RECORD-FORMAT.md](../../RECORD-FORMAT.md) · Vocabulary: [controlled-vo
 | [hlf-can](../../records/hlf-can.md) | High-latitude forest soil spectral library, northern Canada (HLF_CAN) | dataset | soil-science | laboratory | MIR (cm-1) | 289 | open | CC-BY-4.0 | medium |
 | [hsdos](../../records/hsdos.md) | Hungarian Soil Degradation Observation System spectral library (HSDOS) | dataset | soil-science | laboratory | VNIR (nm) | 5490 | open | CC-BY-4.0 | medium |
 | [icraf-isric](../../records/icraf-isric.md) | ICRAF-ISRIC global VNIR soil spectral library | dataset | soil-science | laboratory | VNIR (nm) | 4438 | open | CC-BY-4.0 | medium |
+| [karly-soil-moisture](../../records/karly-soil-moisture.md) | KarLy soil-moisture hyperspectral benchmark | dataset | soil-science | field | visible / near-infrared (nm) | 1 | open | CC-BY-4.0 | medium |
 | [kssl](../../records/kssl.md) | USDA-NRCS NCSS Kellogg Soil Survey Laboratory MIR library | dataset | soil-science | laboratory | MIR (cm-1) | >=20000 | open | unknown | low |
 | [lf-bra](../../records/lf-bra.md) | Farm-scale soil spectral library, Brazil (LF_BRA) | dataset | soil-science | laboratory | VNIR (nm) | 102 | open | CC-BY-4.0 | medium |
 | [lucas](../../records/lucas.md) | LUCAS topsoil spectral collection | collection | soil-science | laboratory | MIR (cm-1); VNIR (nm) | unknown | registration | unknown | low |
@@ -29,5 +30,6 @@ Schema: [RECORD-FORMAT.md](../../RECORD-FORMAT.md) · Vocabulary: [controlled-vo
 | [neospectra-nir](../../records/neospectra-nir.md) | NeoSpectra handheld NIR soil spectral dataset | dataset | soil-science | handheld | NIR (nm) | 2106 | open | CC-BY-4.0 | medium |
 | [nz-pinus-mir](../../records/nz-pinus-mir.md) | New Zealand Pinus radiata forest soil MIR library | dataset | soil-science | laboratory | MIR (cm-1) | unknown | open | unknown | low |
 | [ossl](../../records/ossl.md) | Open Soil Spectral Library (OSSL) v1.3 | aggregator | soil-science | laboratory | MIR (cm-1); VNIR (nm); NIR (nm) | 88867 | open | mixed (per source dataset) | medium |
+| [soil-seven-led-moisture](../../records/soil-seven-led-moisture.md) | Seven-LED soil-moisture spectra | dataset | soil-science | laboratory | seven discrete near-infrared channels (nm) | unknown | open | CC-BY-4.0 | medium |
 | [thailand-homemade-soil-nir](../../records/thailand-homemade-soil-nir.md) | Thailand agricultural soil homemade-NIR dataset | dataset | soil-science | laboratory | near-infrared (nm) | 190 | open | CC-BY-4.0 | medium |
 | [ws-swind](../../records/ws-swind.md) | Southwestern India watershed soil spectral library (WS_SWIND) | dataset | soil-science | laboratory | MIR (cm-1) | 189 | open | CC-BY-4.0 | medium |

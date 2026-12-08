@@ -4,11 +4,11 @@
 
 This folder holds one Markdown record per spectral dataset, collection, aggregator or portal. Each record starts with YAML front matter followed by prose. The format is defined in [RECORD-FORMAT.md](RECORD-FORMAT.md); allowed values are listed in [controlled-vocab.yaml](controlled-vocab.yaml).
 
-27 records across 4 domains.
+29 records across 4 domains.
 
 | ID | Domain | Records |
 |---|---|---|
-| 1 | [Soil science and digital soil mapping](index/by-domain/soil-science.md) | 23 |
+| 1 | [Soil science and digital soil mapping](index/by-domain/soil-science.md) | 25 |
 | 3 | [Food and feed quality, authenticity, and safety](index/by-domain/food-feed-quality.md) | 1 |
 | 6 | [Geoscience and geological materials](index/by-domain/geoscience.md) | 2 |
 | 9 | [Astronomy](index/by-domain/astronomy.md) | 1 |
