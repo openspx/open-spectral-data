@@ -22,10 +22,12 @@
 #       additions or edits. Each failure says how to split the work.
 #
 # Post-merge: the `regenerate` job runs only on push to `main`. It rewrites the
-# generated pages and commits them with the Actions token. That token's pushes
-# do not trigger workflow runs, so the regeneration commit is not itself checked;
-# it also relies on a ruleset bypass for the GitHub Actions app to push to a
-# protected `main`.
+# generated pages and commits them with a short-lived token from the
+# `openspx-index` GitHub App. The app is an `Integration` bypass actor on ruleset
+# `28864171`, so the push is allowed to a protected `main`. App-token pushes do
+# trigger workflow runs, so the regeneration commit carries `[skip ci]` and the
+# job also refuses to run when the head commit message contains it. The app
+# credentials live in the `main` environment, restricted to the `main` branch.
 
 name: Validate records
 
@@ -128,15 +130,27 @@ jobs:
 
   regenerate:
     name: Regenerate generated pages
-    if: github.event_name == 'push'
+    if: >-
+      github.event_name == 'push' &&
+      !contains(github.event.head_commit.message, '[skip ci]')
     runs-on: ubuntu-latest
+    environment: main
     permissions:
-      contents: write
+      contents: read
     steps:
+      - name: Mint an installation token
+        id: app-token
+        uses: actions/create-github-app-token@v2
+        with:
+          app-id: ${{ secrets.APP_ID }}
+          private-key: ${{ secrets.APP_PRIVATE_KEY }}
+          permission-contents: write
+
       - name: Check out main
         uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          token: ${{ steps.app-token.outputs.token }}
 
       - name: Install uv
         uses: astral-sh/setup-uv@v6
@@ -152,10 +166,10 @@ jobs:
 
       - name: Commit and push if the pages changed
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "openspx-index[bot]"
+          git config user.email "6110549+openspx-index[bot]@users.noreply.github.com"
           git add -A -- datasets/README.md datasets/index
           git diff --staged --quiet || {
-            git commit -m "docs(datasets): regenerate index pages"
+            git commit -m "docs(datasets): regenerate index pages [skip ci]"
             git push
           }
