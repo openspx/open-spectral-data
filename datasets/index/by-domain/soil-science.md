@@ -2,7 +2,7 @@
 
 # Soil science and digital soil mapping
 
-20 record(s); 20 list this as the lead domain.
+25 record(s); 25 list this as the lead domain.
 
 Schema: [RECORD-FORMAT.md](../../RECORD-FORMAT.md) · Vocabulary: [controlled-vocab.yaml](../../controlled-vocab.yaml) · All records: [all.md](../all.md)
 
@@ -12,19 +12,24 @@ Schema: [RECORD-FORMAT.md](../../RECORD-FORMAT.md) · Vocabulary: [controlled-vo
 | [afsis-ghasis](../../records/afsis-ghasis.md) | AfSIS Phase 2 — GhaSIS (Ghana) | dataset | soil-science | laboratory | MIR (cm-1) | 3433 | open | CC-BY-4.0 | medium |
 | [afsis-nisis](../../records/afsis-nisis.md) | AfSIS Phase 2 — NiSIS (Nigeria) | dataset | soil-science | laboratory | MIR (cm-1) | 1491 | open | CC-BY-4.0 | medium |
 | [afsis-tansis](../../records/afsis-tansis.md) | AfSIS Phase 2 — TanSIS (Tanzania) | dataset | soil-science | laboratory | MIR (cm-1) | 29300 | open | CC-BY-4.0 | medium |
+| [agroscope-ssl-2024](../../records/agroscope-ssl-2024.md) | Agroscope soil spectral library 2024 | dataset | soil-science | laboratory | visible / near-infrared (nm) | 134 | open | CC-BY-NC-SA-4.0 | medium |
 | [aut](../../records/aut.md) | Austrian NIR soil spectral library (AUT) | dataset | soil-science | laboratory | NIR (nm) | 2129 | open | CC-BY-4.0 | medium |
 | [besb](../../records/besb.md) | Brazilian Soil Spectral Library (BESB) | dataset | soil-science | laboratory | VNIR (nm); MIR (cm-1) | 16084 | open | CC-BY-4.0 | medium |
 | [caf](../../records/caf.md) | Central Africa soil spectral library (CAF) | dataset | soil-science | laboratory | MIR (cm-1) | 1852 | open | CC-BY-4.0 | medium |
 | [cassl](../../records/cassl.md) | Central African Soil Spectral Library (CASSL) | dataset | soil-science | laboratory | MIR (cm-1) | 1800 | open | unknown | medium |
+| [csic-probefield](../../records/csic-probefield.md) | CSIC ProbeField soil spectra and laboratory references | dataset | soil-science | laboratory | visible / near-infrared (nm) | unknown | open | CC BY-NC-SA (version not established) | medium |
 | [gpkor](../../records/gpkor.md) | Gyeonggi Province NIR soil spectral library, South Korea (GPKOR) | dataset | soil-science | laboratory | NIR (nm) | 1500 | open | CC-BY-4.0 | medium |
 | [hlf-can](../../records/hlf-can.md) | High-latitude forest soil spectral library, northern Canada (HLF_CAN) | dataset | soil-science | laboratory | MIR (cm-1) | 289 | open | CC-BY-4.0 | medium |
-| [hsdos](../../records/hsdos.md) | Hungarian Soil Degradation Observation System spectral library (HSDOS) | dataset | soil-science | laboratory | maintainer-documented visible/near-infrared (nm) | 5490 | open | unknown | medium |
+| [hsdos](../../records/hsdos.md) | Hungarian Soil Degradation Observation System spectral library (HSDOS) | dataset | soil-science | laboratory | VNIR (nm) | 5490 | open | CC-BY-4.0 | medium |
 | [icraf-isric](../../records/icraf-isric.md) | ICRAF-ISRIC global VNIR soil spectral library | dataset | soil-science | laboratory | VNIR (nm) | 4438 | open | CC-BY-4.0 | medium |
+| [karly-soil-moisture](../../records/karly-soil-moisture.md) | KarLy soil-moisture hyperspectral benchmark | dataset | soil-science | field | visible / near-infrared (nm) | 1 | open | CC-BY-4.0 | medium |
 | [kssl](../../records/kssl.md) | USDA-NRCS NCSS Kellogg Soil Survey Laboratory MIR library | dataset | soil-science | laboratory | MIR (cm-1) | >=20000 | open | unknown | low |
 | [lf-bra](../../records/lf-bra.md) | Farm-scale soil spectral library, Brazil (LF_BRA) | dataset | soil-science | laboratory | VNIR (nm) | 102 | open | CC-BY-4.0 | medium |
-| [lucas](../../records/lucas.md) | LUCAS topsoil spectral collection | collection | soil-science | laboratory | historically inspected OSSL v1.3 visible/near-infrared subset (nm) | unknown | mixed | unknown | medium |
-| [mtq](../../records/mtq.md) | Martinique NIR soil spectral library (MTQ) | dataset | soil-science | laboratory | NIR (nm) | 98 | open | CC-BY-NC-4.0 | medium |
+| [lucas](../../records/lucas.md) | LUCAS topsoil spectral collection | collection | soil-science | laboratory | MIR (cm-1); VNIR (nm) | unknown | registration | unknown | low |
+| [mtq](../../records/mtq.md) | Martinique NIR soil spectral library (MTQ) | dataset | soil-science | laboratory | NIR (nm) | 516 | open | CC-BY-4.0 | medium |
 | [neospectra-nir](../../records/neospectra-nir.md) | NeoSpectra handheld NIR soil spectral dataset | dataset | soil-science | handheld | NIR (nm) | 2106 | open | CC-BY-4.0 | medium |
 | [nz-pinus-mir](../../records/nz-pinus-mir.md) | New Zealand Pinus radiata forest soil MIR library | dataset | soil-science | laboratory | MIR (cm-1) | unknown | open | unknown | low |
 | [ossl](../../records/ossl.md) | Open Soil Spectral Library (OSSL) v1.3 | aggregator | soil-science | laboratory | MIR (cm-1); VNIR (nm); NIR (nm) | 88867 | open | mixed (per source dataset) | medium |
+| [soil-seven-led-moisture](../../records/soil-seven-led-moisture.md) | Seven-LED soil-moisture spectra | dataset | soil-science | laboratory | seven discrete near-infrared channels (nm) | unknown | open | CC-BY-4.0 | medium |
+| [thailand-homemade-soil-nir](../../records/thailand-homemade-soil-nir.md) | Thailand agricultural soil homemade-NIR dataset | dataset | soil-science | laboratory | near-infrared (nm) | 190 | open | CC-BY-4.0 | medium |
 | [ws-swind](../../records/ws-swind.md) | Southwestern India watershed soil spectral library (WS_SWIND) | dataset | soil-science | laboratory | MIR (cm-1) | 189 | open | CC-BY-4.0 | medium |
