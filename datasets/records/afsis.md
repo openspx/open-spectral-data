@@ -20,9 +20,10 @@ spectral_coverage:
 spectral_units:
 - cm-1
 measurement_mode:
-- reflectance
-count: 18500
-count_qualifier: approx
+- absorbance
+- other
+count: null
+count_qualifier: unknown
 reference_variables:
 - name: pH
   kind: continuous
@@ -40,21 +41,25 @@ reference_variables:
   kind: continuous
   measured: unknown
 access_class: open
-licence: CC-BY-4.0
+licence: unknown
 download_url: https://data.worldagroforestry.org/dataset.xhtml?persistentId=doi:10.34725/DVN/QXCWP1
 known_gaps:
-- Count is the Phase I figure (~18,500); Phase II country totals are separate.
+- "Saved depositor-supplied DataCite metadata has no rights statement; original Dataverse terms could not be reopened. OSSL source-card CC-BY does not independently confirm the original deposit licence."
+- "No numerical files, target joins or source-to-OSSL equivalence were inspected. Phase-I, country children and OSSL views must not be counted as independent populations."
+- "OSSL MIR cards identify stored absorbance; original-file transformations and property-specific methods remain unverified."
+- Approximately 18,500 describes original Phase I only; no combined Phase-I/II collection total is established.
 - OSSL AFSIS1 and AFSIS2 are combined in this record.
 - Property methods and measured-versus-derived status are not stated.
 confidence: medium
-last_verified:
-verification_notes: Repo prose and OSSL catalogue checked; Dataverse terms not reopened.
+last_verified: '2026-12-02'
+verification_notes: "2026-12-02: OSSL maintainer AFSIS1/AFSIS2 cards reopened; standardized MIR products are described as absorbance, with separate contributor-file routes. Saved 2026-11-23 depositor DataCite metadata supports approximately 18500 original Phase-I soils, not a total for this Phase-I/II umbrella, and contains no rights statement. Original Dataverse and live registration routes were inaccessible in this check. No numerical files or target joins inspected. Original reuse terms, source-file transformations and overlaps remain unresolved; the date covers maintainer documentation only, not fresh verification of every original collection."
 part_of: ossl
 children:
 - afsis-tansis
 - afsis-nisis
 - afsis-ghasis
 related: []
+intensity_units: "OSSL standardized MIR products are documented as absorbance; original-collection signal transformation and intensity units remain unresolved."
 ---
 
 # Africa Soil Information Service (AfSIS)
@@ -80,3 +85,13 @@ Phase 2 country datasets:
 - [TanSIS](afsis-tansis.md)
 - [NiSIS](afsis-nisis.md)
 - [GhaSIS](afsis-ghasis.md)
+
+## Evidence and limitations
+
+Approximately 18,500 is a **provider-reported Phase-I scan count**, not a combined total for this umbrella and its Phase-II children. The reopened OSSL cards describe different redistributed views (1,907 Phase-I and 819 Phase-II laboratory rows); those are maintainer-reported table sizes, not independently counted spectra or original campaign totals. Do not add parent, children and redistributed views as independent samples.
+
+The stored signal is documented as absorbance for the OSSL MIR views. Diffuse-reflectance acquisition does not establish an identical transformation for every original file. No numerical arrays, sample joins, target units or original-to-OSSL equivalence were inspected here.
+
+The saved depositor registration has no rights statement. The OSSL cards display CC-BY, but original Dataverse terms remain unverified; `licence: unknown` records that gap, not a determination that reuse is prohibited. The country entries document smaller chemistry subsets, and no complete target table for the umbrella is established.
+
+Sources: [depositor DOI metadata](https://api.datacite.org/dois/10.34725/DVN/QXCWP1); [OSSL Phase-I card](https://docs.soilspectroscopy.org/datasets/AFSIS1.html); [OSSL Phase-II card](https://docs.soilspectroscopy.org/datasets/AFSIS2.html). The 2026-12-02 date covers reopened maintainer cards; registration evidence retains its saved 2026-11-23 scope.
