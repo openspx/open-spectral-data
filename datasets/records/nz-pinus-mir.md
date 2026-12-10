@@ -21,7 +21,7 @@ spectral_coverage:
 spectral_units:
 - cm-1
 measurement_mode:
-- reflectance
+- absorbance
 count:
 count_qualifier: unknown
 reference_variables:
@@ -71,24 +71,27 @@ reference_variables:
   kind: continuous
   measured: unknown
 access_class: open
-licence: unknown
+licence: CC-BY-4.0
 download_url: https://figshare.com/articles/dataset/Soil_data_from_Pinus_radiata_forests_in_New_Zealand_FR380_trial_series/20506587/2
 known_gaps:
-- Sample count is not stated in the repo prose.
-- Licence is not stated in the repo prose.
-- Property methods and measured-versus-derived status are not stated.
-confidence: low
-last_verified:
-verification_notes: Repo prose only; figshare record not reopened.
+- "Original specimen total remains unknown; OSSL reports 776 rows, not a locally counted original total."
+- "Original laboratory-ID mapping and spectra-to-chemistry joins remain uninspected."
+- "CC BY 4.0 is supported by saved 23 November provider metadata; original retrieval failed in this pass."
+- "Property-level target origins and raw-to-standardized signal equivalence remain unverified."
+confidence: medium
+last_verified: '2026-12-02'
+verification_notes: "2 December 2026: OSSL PF_NZL card reopened; original Figshare and API retrieval failed. Saved 23 November original v2 metadata documents file formats, 35-site context, laboratory-ID mapping and CC BY 4.0. OSSL reports 776 rows and stored absorbance; these are not locally observed original specimen counts. No numerical spectra or chemistry joins inspected."
 part_of: ossl
 children: []
 related: []
 ---
 
-# Mid-infrared spectroscopy for planted forest soil and foliage nutrition predictions, New Zealand
+# New Zealand Pinus radiata forest soil MIR library
 
-**Garrett, L. G., Sanderman, J., Palmer, D. J., Dean, F., Patel, S., Bridson, J. H., & Carlin, T. (2022). Mid-infrared spectroscopy for planted forest soil and foliage nutrition predictions, new zealand case study. Trees, Forests and People, 8, 100280**
-- [paper link](https://doi.org/10.1016/j.tfp.2022.100280)
-- [data link](https://figshare.com/articles/dataset/Soil_data_from_Pinus_radiata_forests_in_New_Zealand_FR380_trial_series/20506587/2)
-- soil properties: soil pH, total carbon, total nitrogen, total phosphorus, available aluminium, available calcium, CEC (cation exchange capacity), base saturation, and the following elemental totals: aluminium, calcium, iron, potassium, magnesium, nickel, and zinc
-- spectra: MIR
+The [original Figshare v2 deposit](https://figshare.com/articles/dataset/Soil_data_from_Pinus_radiata_forests_in_New_Zealand_FR380_trial_series/20506587/2) accompanies the [Garrett et al. paper](https://doi.org/10.1016/j.tfp.2022.100280). Saved 23 November 2026 provider metadata describes 35 sites, CSV/XLSX tables, OPUS/ZIP spectra, a mapping between Scion and other laboratory IDs, and CC BY 4.0.
+
+## Evidence and limitations
+
+The reopened [OSSL PF_NZL card](https://docs.soilspectroscopy.org/datasets/PF_NZL.html) reports 776 rows and stored MIR absorbance: original 400-8000 cm-1, standardized 600-4000 cm-1. The row count is not an inspected original-source specimen count. The card reports 640 missing clay values among 776 rows, illustrating that listed properties are not complete targets for every spectrum.
+
+Reported properties include pH, carbon, nitrogen, phosphorus, exchangeable cations and elemental totals. Their exact methods, units and independently measured/derived status must be checked in the original dictionary. Laboratory-ID mapping is needed to establish pairings; no joins or numerical file checks have been performed. Figshare retrieval failed during this pass. The paper includes foliage analyses; do not infer that every deposit file belongs to the soil-only OSSL view. Original and OSSL representations overlap.
