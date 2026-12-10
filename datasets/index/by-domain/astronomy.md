@@ -2,11 +2,10 @@
 
 # Astronomy
 
-2 record(s); 2 list this as the lead domain.
+1 record(s); 1 list this as the lead domain.
 
 Schema: [RECORD-FORMAT.md](../../RECORD-FORMAT.md) · Vocabulary: [controlled-vocab.yaml](../../controlled-vocab.yaml) · All records: [all.md](../all.md)
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
 | [pds-spectra](../../records/pds-spectra.md) | NASA PDS Geosciences Node Spectral Library and RELAB | portal | astronomy | laboratory | UV-far-IR (nm) | unknown | open | unknown | low |
-| [sdss-dr20](../../records/sdss-dr20.md) | Sloan Digital Sky Survey | portal | astronomy | telescope | historically inspected single BOSS optical spectrum; not survey-wide coverage (angstrom) | unknown | open | SDSS data-use and citation terms | medium |

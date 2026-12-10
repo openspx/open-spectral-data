@@ -1,6 +1,7 @@
-# Guardrail paths: the shared contract (vocabulary, record schema, generators) and
-# the repository's own contributor documentation. Changes here must not ride along
-# with a record edit, so each path is owned by a single code owner.
+# Guardrail paths: the shared contract (vocabulary, record schema, generators),
+# the CI workflows and the repository's own contributor documentation. Changes
+# here must not ride along with a record edit, so each path is owned by a single
+# code owner.
 #
 # Owners: @zefangshen. A CODEOWNERS entry only resolves if the account has write
 # access to the repository; one that does not resolve is silently ignored by GitHub.
@@ -22,6 +23,11 @@
 datasets/controlled-vocab.yaml   @zefangshen
 datasets/RECORD-FORMAT.md        @zefangshen
 scripts/                         @zefangshen
+
+# CI workflows. The `openspx-index` GitHub App is the bypass actor for the
+# regeneration commit, and it has no `Workflows` permission, so workflow changes
+# still go through code-owner-reviewed pull requests.
+.github/workflows/               @zefangshen
 
 # Repository documentation (leading slash anchors to the repository root, so the
 # generated datasets/README.md is not captured by the README.md rule)
