@@ -7,13 +7,14 @@ equals the filename, matches the slug pattern and is unique; domains is a
 non-empty, duplicate-free list of known slugs; spectral_units equals the set
 of coverage units; the DOI is bare; dates are ISO; measured is tri-state;
 part_of/children are reciprocal; relative links resolve; there is exactly one
-H1. Then regenerates the indexes in memory and fails if the committed pages
-are stale.
+H1. Then, by default, regenerates the indexes in memory and fails if the
+committed pages are stale.
 
 Reads only the local working tree. No network access.
 
 Usage:
     uv run scripts/validate_records.py
+    uv run scripts/validate_records.py --records-only
 """
 
 from __future__ import annotations
@@ -391,7 +392,12 @@ def check_generated(root: pathlib.Path, report: Report) -> None:
 
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.parse_args(argv)
+    parser.add_argument(
+        "--records-only",
+        action="store_true",
+        help="validate records but skip the committed-pages-vs-regenerated comparison",
+    )
+    args = parser.parse_args(argv)
 
     root = build_indexes.root_dir()
     report = Report()
@@ -420,7 +426,8 @@ def main(argv: list[str] | None = None) -> int:
         texts[record_id] = text
 
     check_reciprocity(records, paths, texts, report)
-    check_generated(root, report)
+    if not args.records_only:
+        check_generated(root, report)
 
     return report.summary(len(records))
 
