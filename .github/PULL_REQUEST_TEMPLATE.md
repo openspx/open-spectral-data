@@ -24,9 +24,8 @@ A contract change (`datasets/controlled-vocab.yaml`, `datasets/RECORD-FORMAT.md`
 ### Commits
 
 - [ ] Each record — new or edited — is its own commit; no commit spans two records.
-- [ ] Regenerated pages (`datasets/README.md`, `datasets/index/**`) are their own commit,
-  never one that also touches records, the contract or root docs. CI enforces this, so
-  reviewers skip the generated output.
+- [ ] The PR does not commit generated pages (`datasets/README.md`, `datasets/index/**`).
+  `main` regenerates them after merge, and CI rejects a PR that touches them.
 
 ### Deletions
 
@@ -44,11 +43,10 @@ A contract change (`datasets/controlled-vocab.yaml`, `datasets/RECORD-FORMAT.md`
 ## Verification
 
 ```bash
-uv run scripts/validate_records.py
-uv run scripts/build_indexes.py && git status --short
+uv run scripts/validate_records.py --records-only
 ```
 
-<!-- Paste the validator output. Expected: 0 errors, and an empty status from the second command. -->
+<!-- Paste the validator output. Expected: 0 errors. -->
 
 ## Notes for the reviewer
 

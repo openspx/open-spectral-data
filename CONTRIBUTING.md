@@ -19,9 +19,9 @@ Thank you for considering contributing to this project 🎉
     [`datasets/RECORD-FORMAT.md`](datasets/RECORD-FORMAT.md), followed by prose with the
     name, description and link(s) to download.
 
-    The indexes (`datasets/README.md` and `datasets/index/`) are generated — never edit
-    them by hand. After changing a record, run `uv run scripts/build_indexes.py` and
-    commit its output.
+    The indexes (`datasets/README.md` and `datasets/index/`) are generated on
+    `main` after merge — never edit or commit them. To preview the output locally,
+    run `uv run scripts/build_indexes.py` and discard the result.
 4. Commit with clear messages
   ```bash
   git commit -m "feat(datasets): add <id> record"
@@ -29,10 +29,10 @@ Thank you for considering contributing to this project 🎉
 5. Push to your fork
 6. Open a Pull Request
 
-    Before opening the PR, run `uv run scripts/build_indexes.py` and commit the result,
-    then run `uv run scripts/validate_records.py` from the repository root and fix
-    anything it reports.
+    Before opening the PR, run `uv run scripts/validate_records.py --records-only`
+    from the repository root and fix anything it reports.
 
-    CI runs the same two commands on every pull request into `main`, and also enforces
-    the PR caps in [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md):
+    CI runs that validation on every pull request into `main`, rejects any change
+    to the generated pages, and also enforces the PR caps in
+    [.github/PULL_REQUEST_TEMPLATE.md](.github/PULL_REQUEST_TEMPLATE.md):
     at most 20 records and under ~500 changed lines excluding generated pages.
