@@ -2,9 +2,9 @@
 
 # Records by access
 
-38 records.
+40 records.
 
-## open (36)
+## open (37)
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
@@ -24,6 +24,7 @@
 | [hlf-can](../records/hlf-can.md) | High-latitude forest soil spectral library, northern Canada (HLF_CAN) | dataset | soil-science | laboratory | MIR (cm-1) | 289 | open | CC-BY-4.0 | medium |
 | [hsdos](../records/hsdos.md) | Hungarian Soil Degradation Observation System spectral library (HSDOS) | dataset | soil-science | laboratory | VNIR (nm) | 5490 | open | CC-BY-4.0 | medium |
 | [icraf-isric](../records/icraf-isric.md) | ICRAF-ISRIC global VNIR soil spectral library | dataset | soil-science | laboratory | VNIR (nm) | 4438 | open | CC-BY-4.0 | medium |
+| [infra-art-ftir](../records/infra-art-ftir.md) | INFRA-ART FTIR reference materials | dataset | art-conservation | laboratory | selected FTIR raw reference materials (cm-1) | 1085 | open | CC-BY-NC-4.0 (spectra); CC0-1.0 (metadata) | high |
 | [karly-soil-moisture](../records/karly-soil-moisture.md) | KarLy soil-moisture hyperspectral benchmark | dataset | soil-science | field | visible / near-infrared (nm) | 1 | open | CC-BY-4.0 | medium |
 | [kssl](../records/kssl.md) | USDA-NRCS NCSS Kellogg Soil Survey Laboratory MIR library | dataset | soil-science | laboratory | MIR (cm-1) | >=20000 | open | unknown | low |
 | [lf-bra](../records/lf-bra.md) | Farm-scale soil spectral library, Brazil (LF_BRA) | dataset | soil-science | laboratory | VNIR (nm) | 102 | open | CC-BY-4.0 | medium |
@@ -51,8 +52,9 @@
 |---|---|---|---|---|---|---|---|---|---|
 | [lucas](../records/lucas.md) | LUCAS topsoil spectral collection | collection | soil-science | laboratory | MIR (cm-1); VNIR (nm) | unknown | registration | unknown | low |
 
-## on-request (1)
+## on-request (2)
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
 | [ecostress-spectral-library](../records/ecostress-spectral-library.md) | ECOSTRESS Spectral Library | aggregator | geoscience | laboratory | visible / infrared; component-dependent (nm) | unknown | on-request | unknown | medium |
+| [irug](../records/irug.md) | IRUG | collection | art-conservation | laboratory | infrared / Raman (cm-1) | unknown | on-request | unknown | medium |
