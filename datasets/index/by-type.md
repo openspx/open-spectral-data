@@ -2,9 +2,9 @@
 
 # Records by type
 
-34 records.
+38 records.
 
-## dataset (29)
+## dataset (30)
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
@@ -36,19 +36,23 @@
 | [soil-seven-led-moisture](../records/soil-seven-led-moisture.md) | Seven-LED soil-moisture spectra | dataset | soil-science | laboratory | seven discrete near-infrared channels (nm) | unknown | open | CC-BY-4.0 | medium |
 | [sugar-process](../records/sugar-process.md) | Sugar Process | dataset | food-feed-quality | laboratory | fluorescence excitation (nm); fluorescence emission (nm) | 268 | open | unknown | medium |
 | [thailand-homemade-soil-nir](../records/thailand-homemade-soil-nir.md) | Thailand agricultural soil homemade-NIR dataset | dataset | soil-science | laboratory | near-infrared (nm) | 190 | open | CC-BY-4.0 | medium |
+| [usgs-splib-07](../records/usgs-splib-07.md) | USGS Spectral Library | dataset | geoscience | laboratory, field, airborne | provider-reported overall UV/visible/infrared range; individual grids vary (um) | unknown | open | USGS public-domain notice; contributed-data exceptions | medium |
 | [ws-swind](../records/ws-swind.md) | Southwestern India watershed soil spectral library (WS_SWIND) | dataset | soil-science | laboratory | MIR (cm-1) | 189 | open | CC-BY-4.0 | medium |
 
-## collection (2)
+## collection (4)
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
 | [afsis](../records/afsis.md) | Africa Soil Information Service (AfSIS) spectral collection | collection | soil-science | laboratory | MIR (cm-1) | ~18500 | open | CC-BY-4.0 | medium |
 | [lucas](../records/lucas.md) | LUCAS topsoil spectral collection | collection | soil-science | laboratory | MIR (cm-1); VNIR (nm) | unknown | registration | unknown | low |
+| [relab](../records/relab.md) | RELAB | collection | geoscience, astronomy | laboratory | selected PDS bidirectional reflectance records (nm) | unknown | open | Brown permission notice; commercial-product incorporation restricted | medium |
+| [rruff](../records/rruff.md) | RRUFF | collection | geoscience | laboratory | Raman / infrared (cm-1) | unknown | open | unknown | low |
 
-## aggregator (1)
+## aggregator (2)
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
+| [ecostress-spectral-library](../records/ecostress-spectral-library.md) | ECOSTRESS Spectral Library | aggregator | geoscience | laboratory | visible / infrared; component-dependent (nm) | unknown | on-request | unknown | medium |
 | [ossl](../records/ossl.md) | Open Soil Spectral Library (OSSL) v1.3 | aggregator | soil-science | laboratory | MIR (cm-1); VNIR (nm); NIR (nm) | 88867 | open | mixed (per source dataset) | medium |
 
 ## portal (2)
