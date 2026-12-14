@@ -52,11 +52,13 @@ access_class: open
 licence: CC-BY-4.0
 download_url: https://data.mendeley.com/datasets/88c5kvmgbf/1
 known_gaps:
-- Coordinates are absent from the OSSL site table.
-- Property methods and measured-versus-derived status are not stated.
+- "Coordinates are absent from the OSSL site table."
+- "Original organic matter and OSSL organic carbon are different labels; their conversion, units and equivalence have not been verified."
+- "Version 2 is the same deposit family, not an independent 102-soil collection."
+- "ID alignment is provider-documented, not checked in files; current licence confirmation relies on the dated provider review."
 confidence: medium
-last_verified:
-verification_notes: OSSL catalogue checked; Mendeley record not reopened.
+last_verified: '2026-12-02'
+verification_notes: "2 December 2026: original Mendeley v1 description reopened. Provider documents 102 soils, laboratory fertility tests and four ID-linked tab-delimited tables. Saved 23 November review records CC BY 4.0; licence not independently reconfirmed in this pass. No numerical rows inspected. Original organic matter must not be silently equated with OSSL organic carbon; v1/v2 are one deposit family."
 part_of: ossl
 children: []
 related: []
@@ -64,10 +66,12 @@ related: []
 
 # Farm-scale soil spectral library, Brazil (LF_BRA)
 
-Farm-scale soil spectral library from two local farms in Brazil, 102 samples, VNIR 431–2153 nm.
+The [original v1 deposit](https://data.mendeley.com/datasets/88c5kvmgbf/1) describes 102 soils from two Brazilian agricultural areas. Four tab-delimited text tables contain fertility results, visible/near-infrared reflectance, X-ray fluorescence and laser-induced breakdown spectra. The VNIR component is the scope of this record; other techniques do not create additional independent soils.
 
-The OSSL v1.3 release standardizes clay, organic carbon (ISO 10694), CEC, pH (CaCl₂, ISO 10390), and ion-exchange-resin-extractable P, K, Ca and Mg.
+## Evidence and limitations
 
-Original source: [Mendeley Data, doi:10.17632/88c5kvmgbf.1](https://data.mendeley.com/datasets/88c5kvmgbf/1). Contact: Tiago Rodrigues Tavares (USP).
+The provider describes laboratory fertility tests and a shared ID column across all four tables. LIBS uses samples in columns; the other tables use samples in rows. This pairing is documented, not locally inspected.
 
-This record was assembled from the OSSL v1.3 catalogue; the Mendeley deposit was not reopened during the pass.
+Original targets include clay, organic matter, cation-exchange capacity, pH, base saturation and extractable P, K, Ca and Mg. The [OSSL representation](https://docs.soilspectroscopy.org/datasets/LF_BRA.html) instead names organic carbon; their conversion and numerical equivalence are unresolved. The front-matter carbon entry describes OSSL, not a verified original carbon assay. Units and measured/derived flags remain unresolved at field level.
+
+[Version 2](https://data.mendeley.com/datasets/88c5kvmgbf/2) belongs to the same deposit family; do not count both releases independently. CC BY 4.0 is supported by the saved 23 November provider review, not reconfirmed licence metadata in this pass. No numerical files were inspected.

@@ -20,7 +20,7 @@ spectral_coverage:
 spectral_units:
 - cm-1
 measurement_mode:
-- reflectance
+- absorbance
 count: 289
 count_qualifier: exact
 reference_variables:
@@ -52,14 +52,16 @@ reference_variables:
   kind: continuous
   measured: unknown
 access_class: open
-licence: CC-BY-4.0
+licence: unknown
 download_url: https://zenodo.org/records/10609291
 known_gaps:
-- MIR acquisition mode is not stated in the OSSL catalogue.
-- Property methods and measured-versus-derived status are not stated.
+- "Count 289 is maintainer-reported OSSL coverage, not a locally observed original-deposit specimen total."
+- "Original licence remains unconfirmed; the maintainer CC-BY badge does not establish the original licence version."
+- "Original v2 corrects earlier coordinates; coordinate values, target joins and raw-to-standardized signal equivalence remain uninspected."
+- "Method-coded OSSL fields do not independently establish the origin or correctness of every original target."
 confidence: medium
-last_verified:
-verification_notes: OSSL catalogue checked; Zenodo record not reopened.
+last_verified: '2026-12-02'
+verification_notes: "2 December 2026: OSSL maintainer card reopened; original Zenodo retrieval failed. The 289 count and MIR absorbance describe the documented OSSL representation. Saved 23 November deposit review identified corrected-v2 DRIFT and dictionary files and coordinate correction. No numerical files or original licence independently checked in this pass."
 part_of: ossl
 children: []
 related: []
@@ -67,10 +69,10 @@ related: []
 
 # High-latitude forest soil spectral library, northern Canada (HLF_CAN)
 
-Local soil spectral library from high-latitude forests of northern Canada, 289 samples, MIR 400–4000 cm⁻¹ (standardized 600–4000 cm⁻¹).
+The [OSSL card](https://docs.soilspectroscopy.org/datasets/HLF_CAN.html) reports 289 soil rows and mid-infrared spectra stored as absorbance. Diffuse-reflectance acquisition does not mean stored values are untransformed reflectance. Original coverage is reported as 400-4000 cm-1; OSSL standardizes 600-4000 cm-1.
 
-The OSSL v1.3 release standardizes bulk density (ISO 11272), total nitrogen (ISO 13878), total and organic carbon (ISO 10694), pH (CaCl₂, ISO 10390), electrical conductivity (ISO 11265), and clay, silt and sand (ISO 11277).
+## Evidence and limitations
 
-Original source: [Zenodo record 10609291](https://zenodo.org/records/10609291). Contact: Marcus Schiedung (University of Zurich).
+The card documents nine standardized properties: density, nitrogen, total/organic carbon, calcium-chloride pH, electrical conductivity and texture. Units include g/cm3 for density, mass percent for carbon/nitrogen/texture and dS/m for conductivity. Its summary reports 23 missing nitrogen values and 13 missing pH values; these are documentation, not local counts.
 
-This record was assembled from the OSSL v1.3 catalogue; the Zenodo deposit was not reopened during the pass.
+The [original Zenodo deposit](https://zenodo.org/records/10609291), reviewed on 23 November 2026, describes corrected-v2 DRIFT files, a variable dictionary and corrected coordinates. Original retrieval failed during this pass. Numerical coordinates, spectra-to-target pairing and file quality have not been inspected. Original reuse terms remain unresolved; do not infer CC BY 4.0 solely from the maintainer badge. OSSL and original records are overlapping representations, not independent collections.
