@@ -22,7 +22,7 @@
 | [ecostress-spectral-library](../records/ecostress-spectral-library.md) | ECOSTRESS Spectral Library | aggregator | geoscience | laboratory | visible / infrared; component-dependent (nm) | unknown | on-request | unknown | medium |
 | [gpkor](../records/gpkor.md) | Gyeonggi Province NIR soil spectral library, South Korea (GPKOR) | dataset | soil-science | laboratory | NIR (nm) | 1500 | open | CC-BY-4.0 | medium |
 | [hlf-can](../records/hlf-can.md) | High-latitude forest soil spectral library, northern Canada (HLF_CAN) | dataset | soil-science | laboratory | MIR (cm-1) | 289 | open | CC-BY-4.0 | medium |
-| [hsdos](../records/hsdos.md) | Hungarian Soil Degradation Observation System spectral library (HSDOS) | dataset | soil-science | laboratory | VNIR (nm) | 5490 | open | CC-BY-4.0 | medium |
+| [hsdos](../records/hsdos.md) | Hungarian Soil Degradation Observation System spectral library (HSDOS) | dataset | soil-science | laboratory | maintainer-documented visible/near-infrared (nm) | 5490 | open | unknown | medium |
 | [icraf-isric](../records/icraf-isric.md) | ICRAF-ISRIC global VNIR soil spectral library | dataset | soil-science | laboratory | VNIR (nm) | 4438 | open | CC-BY-4.0 | medium |
 | [infra-art-ftir](../records/infra-art-ftir.md) | INFRA-ART FTIR reference materials | dataset | art-conservation | laboratory | selected FTIR raw reference materials (cm-1) | 1085 | open | CC-BY-NC-4.0 (spectra); CC0-1.0 (metadata) | high |
 | [irug](../records/irug.md) | IRUG | collection | art-conservation | laboratory | infrared / Raman (cm-1) | unknown | on-request | unknown | medium |
@@ -30,10 +30,10 @@
 | [kssl](../records/kssl.md) | USDA-NRCS NCSS Kellogg Soil Survey Laboratory MIR library | dataset | soil-science | laboratory | MIR (cm-1) | >=20000 | open | unknown | low |
 | [lf-bra](../records/lf-bra.md) | Farm-scale soil spectral library, Brazil (LF_BRA) | dataset | soil-science | laboratory | VNIR (nm) | 102 | open | CC-BY-4.0 | medium |
 | [lithium-hyperspectral-cn](../records/lithium-hyperspectral-cn.md) | Clay-type lithium deposit proximal hyperspectral dataset (China) | dataset | geoscience | laboratory, field | SWIR (nm) | unknown | open | CC-BY-4.0 | low |
-| [lucas](../records/lucas.md) | LUCAS topsoil spectral collection | collection | soil-science | laboratory | MIR (cm-1); VNIR (nm) | unknown | registration | unknown | low |
+| [lucas](../records/lucas.md) | LUCAS topsoil spectral collection | collection | soil-science | laboratory | historically inspected OSSL v1.3 visible/near-infrared subset (nm) | unknown | mixed | unknown | medium |
 | [mango-dry-matter-anderson](../records/mango-dry-matter-anderson.md) | Australian mango dry matter and near-infrared spectra | dataset | food-feed-quality | laboratory | visible / near-infrared; original series coverage (nm) | unknown | open | CC-BY-4.0 | medium |
 | [milk-composition-transmittance-nir](../records/milk-composition-transmittance-nir.md) | Milk composition near-infrared transmittance data | dataset | food-feed-quality | laboratory | near-infrared (nm) | 1224 | open | CC-BY-4.0 | medium |
-| [mtq](../records/mtq.md) | Martinique NIR soil spectral library (MTQ) | dataset | soil-science | laboratory | NIR (nm) | 516 | open | CC-BY-4.0 | medium |
+| [mtq](../records/mtq.md) | Martinique NIR soil spectral library (MTQ) | dataset | soil-science | laboratory | NIR (nm) | 98 | open | CC-BY-NC-4.0 | medium |
 | [neospectra-nir](../records/neospectra-nir.md) | NeoSpectra handheld NIR soil spectral dataset | dataset | soil-science | handheld | NIR (nm) | 2106 | open | CC-BY-4.0 | medium |
 | [nvcl](../records/nvcl.md) | National Virtual Core Library (NVCL) | portal | geoscience | other | not stated (nm) | unknown | open | unknown | low |
 | [nz-pinus-mir](../records/nz-pinus-mir.md) | New Zealand Pinus radiata forest soil MIR library | dataset | soil-science | laboratory | MIR (cm-1) | unknown | open | unknown | low |
