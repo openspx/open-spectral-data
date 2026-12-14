@@ -14,16 +14,16 @@
 | [agroscope-ssl-2024](../records/agroscope-ssl-2024.md) | Agroscope soil spectral library 2024 | dataset | soil-science | laboratory | visible / near-infrared (nm) | 134 | open | CC-BY-NC-SA-4.0 | medium |
 | [aut](../records/aut.md) | Austrian NIR soil spectral library (AUT) | dataset | soil-science | laboratory | NIR (nm) | 2129 | open | CC-BY-4.0 | medium |
 | [bacteria-id](../records/bacteria-id.md) | Bacteria-ID | dataset | medical-biological | laboratory | Raman shift (cm-1) | unknown | open | unknown | medium |
-| [besb](../records/besb.md) | Brazilian Soil Spectral Library (BESB) | dataset | soil-science | laboratory | VNIR (nm); MIR (cm-1) | 16084 | open | CC-BY-4.0 | medium |
-| [caf](../records/caf.md) | Central Africa soil spectral library (CAF) | dataset | soil-science | laboratory | MIR (cm-1) | 1852 | open | CC-BY-4.0 | medium |
-| [cassl](../records/cassl.md) | Central African Soil Spectral Library (CASSL) | dataset | soil-science | laboratory | MIR (cm-1) | 1800 | open | unknown | medium |
+| [besb](../records/besb.md) | Brazilian Soil Spectral Library (BESB) | dataset | soil-science | laboratory | historically inspected OSSL visible/near-infrared selection (nm); documented MIR; numerical files not inspected (cm-1) | 16084 | open | CC-BY-4.0 | medium |
+| [caf](../records/caf.md) | Central Africa soil spectral library (CAF) | dataset | soil-science | laboratory | documented standardized OSSL MIR (cm-1) | 1852 | open | unknown | medium |
+| [cassl](../records/cassl.md) | Central African Soil Spectral Library (CASSL) | dataset | soil-science | laboratory | MIR (cm-1) | >=1800 | open | unknown | medium |
 | [coconut-milk-water-ftir](../records/coconut-milk-water-ftir.md) | Coconut milk water-adulteration FTIR data | dataset | food-feed-quality | laboratory | selected workbook wavelength headers; provider labels nm (nm) | 42 | open | CC-BY-4.0 | medium |
 | [corn-eigenvector](../records/corn-eigenvector.md) | Corn | dataset | food-feed-quality | laboratory | near-infrared (nm) | 80 | open | unknown | medium |
 | [csic-probefield](../records/csic-probefield.md) | CSIC ProbeField soil spectra and laboratory references | dataset | soil-science | laboratory | visible / near-infrared (nm) | unknown | open | CC BY-NC-SA (version not established) | medium |
 | [gpkor](../records/gpkor.md) | Gyeonggi Province NIR soil spectral library, South Korea (GPKOR) | dataset | soil-science | laboratory | NIR (nm) | 1500 | open | CC-BY-4.0 | medium |
 | [hlf-can](../records/hlf-can.md) | High-latitude forest soil spectral library, northern Canada (HLF_CAN) | dataset | soil-science | laboratory | MIR (cm-1) | 289 | open | CC-BY-4.0 | medium |
 | [hsdos](../records/hsdos.md) | Hungarian Soil Degradation Observation System spectral library (HSDOS) | dataset | soil-science | laboratory | maintainer-documented visible/near-infrared (nm) | 5490 | open | unknown | medium |
-| [icraf-isric](../records/icraf-isric.md) | ICRAF-ISRIC global VNIR soil spectral library | dataset | soil-science | laboratory | VNIR (nm) | 4438 | open | CC-BY-4.0 | medium |
+| [icraf-isric](../records/icraf-isric.md) | ICRAF-ISRIC global VNIR soil spectral library | dataset | soil-science | laboratory | historically inspected OSSL visible/near-infrared selection (nm) | unknown | open | unknown | medium |
 | [infra-art-ftir](../records/infra-art-ftir.md) | INFRA-ART FTIR reference materials | dataset | art-conservation | laboratory | selected FTIR raw reference materials (cm-1) | 1085 | open | CC-BY-NC-4.0 (spectra); CC0-1.0 (metadata) | high |
 | [karly-soil-moisture](../records/karly-soil-moisture.md) | KarLy soil-moisture hyperspectral benchmark | dataset | soil-science | field | visible / near-infrared (nm) | 1 | open | CC-BY-4.0 | medium |
 | [kssl](../records/kssl.md) | USDA-NRCS NCSS Kellogg Soil Survey Laboratory MIR library | dataset | soil-science | laboratory | MIR (cm-1) | >=20000 | open | unknown | low |
