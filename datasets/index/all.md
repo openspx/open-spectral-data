@@ -29,7 +29,7 @@
 | [karly-soil-moisture](../records/karly-soil-moisture.md) | KarLy soil-moisture hyperspectral benchmark | dataset | soil-science | field | visible / near-infrared (nm) | 1 | open | CC-BY-4.0 | medium |
 | [kssl](../records/kssl.md) | USDA-NRCS NCSS Kellogg Soil Survey Laboratory MIR library | dataset | soil-science | laboratory | MIR (cm-1) | >=20000 | open | unknown | low |
 | [lf-bra](../records/lf-bra.md) | Farm-scale soil spectral library, Brazil (LF_BRA) | dataset | soil-science | laboratory | VNIR (nm) | 102 | open | CC-BY-4.0 | medium |
-| [lithium-hyperspectral-cn](../records/lithium-hyperspectral-cn.md) | Clay-type lithium deposit proximal hyperspectral dataset (China) | dataset | geoscience | laboratory, field | SWIR (nm) | unknown | open | CC-BY-4.0 | low |
+| [lithium-hyperspectral-cn](../records/lithium-hyperspectral-cn.md) | Clay-type lithium deposit proximal hyperspectral dataset (China) | dataset | geoscience | laboratory, field | SWIR (nm) | unknown | open | CC-BY-4.0 | medium |
 | [lucas](../records/lucas.md) | LUCAS topsoil spectral collection | collection | soil-science | laboratory | historically inspected OSSL v1.3 visible/near-infrared subset (nm) | unknown | mixed | unknown | medium |
 | [mango-dry-matter-anderson](../records/mango-dry-matter-anderson.md) | Australian mango dry matter and near-infrared spectra | dataset | food-feed-quality | laboratory | visible / near-infrared; original series coverage (nm) | unknown | open | CC-BY-4.0 | medium |
 | [milk-composition-transmittance-nir](../records/milk-composition-transmittance-nir.md) | Milk composition near-infrared transmittance data | dataset | food-feed-quality | laboratory | near-infrared (nm) | 1224 | open | CC-BY-4.0 | medium |
@@ -40,7 +40,7 @@
 | [ossl](../records/ossl.md) | Open Soil Spectral Library (OSSL) v1.3 | aggregator | soil-science | laboratory | MIR (cm-1); VNIR (nm); NIR (nm) | 88867 | open | mixed (per source dataset) | medium |
 | [pds-spectra](../records/pds-spectra.md) | NASA PDS Geosciences Node Spectral Library and RELAB | portal | astronomy | laboratory | UV-far-IR (nm) | unknown | open | unknown | low |
 | [pharmaceutical-granules](../records/pharmaceutical-granules.md) | Pharmaceutical granules | dataset | pharma-pat | laboratory | stored near-infrared wavenumber axis (cm-1) | 216 | open | unknown | high |
-| [pork-nir-tecator](../records/pork-nir-tecator.md) | Minced pork meat NIR dataset (Tecator) | dataset | food-feed-quality | laboratory | NIR (nm) | 215 | open | Public Domain (Tecator terms) | medium |
+| [pork-nir-tecator](../records/pork-nir-tecator.md) | Tecator chopped-meat NIR dataset | dataset | food-feed-quality | laboratory | NIR (nm) | unknown | open | Tecator dataset permission notice (retain notice on redistribution) | high |
 | [portable-nir-forensic-samples](../records/portable-nir-forensic-samples.md) | Portable-NIR forensic samples | dataset | forensics | handheld | device-dependent near-infrared (nm) | unknown | open | CC-BY-4.0 | medium |
 | [relab](../records/relab.md) | RELAB | collection | geoscience, astronomy | laboratory | selected PDS bidirectional reflectance records (nm) | unknown | open | Brown permission notice; commercial-product incorporation restricted | medium |
 | [rruff](../records/rruff.md) | RRUFF | collection | geoscience | laboratory | Raman / infrared (cm-1) | unknown | open | unknown | low |

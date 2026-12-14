@@ -9,7 +9,7 @@ Schema: [RECORD-FORMAT.md](../../RECORD-FORMAT.md) · Vocabulary: [controlled-vo
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
 | [ecostress-spectral-library](../../records/ecostress-spectral-library.md) | ECOSTRESS Spectral Library | aggregator | geoscience | laboratory | visible / infrared; component-dependent (nm) | unknown | on-request | unknown | medium |
-| [lithium-hyperspectral-cn](../../records/lithium-hyperspectral-cn.md) | Clay-type lithium deposit proximal hyperspectral dataset (China) | dataset | geoscience | laboratory, field | SWIR (nm) | unknown | open | CC-BY-4.0 | low |
+| [lithium-hyperspectral-cn](../../records/lithium-hyperspectral-cn.md) | Clay-type lithium deposit proximal hyperspectral dataset (China) | dataset | geoscience | laboratory, field | SWIR (nm) | unknown | open | CC-BY-4.0 | medium |
 | [nvcl](../../records/nvcl.md) | National Virtual Core Library (NVCL) | portal | geoscience | other | not stated (nm) | unknown | open | unknown | low |
 | [relab](../../records/relab.md) | RELAB | collection | geoscience, astronomy | laboratory | selected PDS bidirectional reflectance records (nm) | unknown | open | Brown permission notice; commercial-product incorporation restricted | medium |
 | [rruff](../../records/rruff.md) | RRUFF | collection | geoscience | laboratory | Raman / infrared (cm-1) | unknown | open | unknown | low |
