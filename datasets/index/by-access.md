@@ -2,9 +2,9 @@
 
 # Records by access
 
-43 records.
+44 records.
 
-## open (40)
+## open (41)
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
@@ -43,6 +43,7 @@
 | [portable-nir-forensic-samples](../records/portable-nir-forensic-samples.md) | Portable-NIR forensic samples | dataset | forensics | handheld | device-dependent near-infrared (nm) | unknown | open | CC-BY-4.0 | medium |
 | [relab](../records/relab.md) | RELAB | collection | geoscience, astronomy | laboratory | selected PDS bidirectional reflectance records (nm) | unknown | open | Brown permission notice; commercial-product incorporation restricted | medium |
 | [rruff](../records/rruff.md) | RRUFF | collection | geoscience | laboratory | Raman / infrared (cm-1) | unknown | open | unknown | low |
+| [sdss-dr20](../records/sdss-dr20.md) | Sloan Digital Sky Survey | portal | astronomy | telescope | historically inspected single BOSS optical spectrum; not survey-wide coverage (angstrom) | unknown | open | SDSS data-use and citation terms | medium |
 | [soil-seven-led-moisture](../records/soil-seven-led-moisture.md) | Seven-LED soil-moisture spectra | dataset | soil-science | laboratory | seven discrete near-infrared channels (nm) | unknown | open | CC-BY-4.0 | medium |
 | [sugar-process](../records/sugar-process.md) | Sugar Process | dataset | food-feed-quality | laboratory | fluorescence excitation (nm); fluorescence emission (nm) | 268 | open | unknown | medium |
 | [thailand-homemade-soil-nir](../records/thailand-homemade-soil-nir.md) | Thailand agricultural soil homemade-NIR dataset | dataset | soil-science | laboratory | near-infrared (nm) | 190 | open | CC-BY-4.0 | medium |

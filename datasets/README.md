@@ -4,7 +4,7 @@
 
 This folder holds one Markdown record per spectral dataset, collection, aggregator or portal. Each record starts with YAML front matter followed by prose. The format is defined in [RECORD-FORMAT.md](RECORD-FORMAT.md); allowed values are listed in [controlled-vocab.yaml](controlled-vocab.yaml).
 
-43 records, 44 domain memberships across 8 domains.
+44 records, 45 domain memberships across 8 domains.
 
 | ID | Domain | Records |
 |---|---|---|
@@ -14,7 +14,7 @@ This folder holds one Markdown record per spectral dataset, collection, aggregat
 | 6 | [Geoscience and geological materials](index/by-domain/geoscience.md) | 6 |
 | 7 | [Medical and biological spectroscopy](index/by-domain/medical-biological.md) | 1 |
 | 8 | [Forensics](index/by-domain/forensics.md) | 1 |
-| 9 | [Astronomy](index/by-domain/astronomy.md) | 2 |
+| 9 | [Astronomy](index/by-domain/astronomy.md) | 3 |
 | 10 | [Art conservation and cultural heritage](index/by-domain/art-conservation.md) | 2 |
 
 Counts: a bare number is exact, `>=N` is at least N, `~N` is approximate, and `N?` marks an unqualified count.
