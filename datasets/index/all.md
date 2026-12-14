@@ -6,10 +6,10 @@
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
-| [afsis](../records/afsis.md) | Africa Soil Information Service (AfSIS) spectral collection | collection | soil-science | laboratory | MIR (cm-1) | ~18500 | open | CC-BY-4.0 | medium |
-| [afsis-ghasis](../records/afsis-ghasis.md) | AfSIS Phase 2 — GhaSIS (Ghana) | dataset | soil-science | laboratory | MIR (cm-1) | 3433 | open | CC-BY-4.0 | medium |
-| [afsis-nisis](../records/afsis-nisis.md) | AfSIS Phase 2 — NiSIS (Nigeria) | dataset | soil-science | laboratory | MIR (cm-1) | 1491 | open | CC-BY-4.0 | medium |
-| [afsis-tansis](../records/afsis-tansis.md) | AfSIS Phase 2 — TanSIS (Tanzania) | dataset | soil-science | laboratory | MIR (cm-1) | 29300 | open | CC-BY-4.0 | medium |
+| [afsis](../records/afsis.md) | Africa Soil Information Service (AfSIS) spectral collection | collection | soil-science | laboratory | MIR (cm-1) | unknown | open | unknown | medium |
+| [afsis-ghasis](../records/afsis-ghasis.md) | AfSIS Phase 2 — GhaSIS (Ghana) | dataset | soil-science | laboratory | MIR (cm-1) | 3433 | open | unknown | medium |
+| [afsis-nisis](../records/afsis-nisis.md) | AfSIS Phase 2 — NiSIS (Nigeria) | dataset | soil-science | laboratory | MIR (cm-1) | 1491 | open | unknown | medium |
+| [afsis-tansis](../records/afsis-tansis.md) | AfSIS Phase 2 — TanSIS (Tanzania) | dataset | soil-science | laboratory | MIR (cm-1) | 29300 | open | unknown | medium |
 | [agroscope-ssl-2024](../records/agroscope-ssl-2024.md) | Agroscope soil spectral library 2024 | dataset | soil-science | laboratory | visible / near-infrared (nm) | 134 | open | CC-BY-NC-SA-4.0 | medium |
 | [aut](../records/aut.md) | Austrian NIR soil spectral library (AUT) | dataset | soil-science | laboratory | NIR (nm) | 2129 | open | CC-BY-4.0 | medium |
 | [bacteria-id](../records/bacteria-id.md) | Bacteria-ID | dataset | medical-biological | laboratory | Raman shift (cm-1) | unknown | open | unknown | medium |
