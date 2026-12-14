@@ -21,8 +21,8 @@
 | [coconut-milk-water-ftir](../records/coconut-milk-water-ftir.md) | Coconut milk water-adulteration FTIR data | dataset | food-feed-quality | laboratory | selected workbook wavelength headers; provider labels nm (nm) | 42 | open | CC-BY-4.0 | medium |
 | [corn-eigenvector](../records/corn-eigenvector.md) | Corn | dataset | food-feed-quality | laboratory | near-infrared (nm) | 80 | open | unknown | medium |
 | [csic-probefield](../records/csic-probefield.md) | CSIC ProbeField soil spectra and laboratory references | dataset | soil-science | laboratory | visible / near-infrared (nm) | unknown | open | CC BY-NC-SA (version not established) | medium |
-| [gpkor](../records/gpkor.md) | Gyeonggi Province NIR soil spectral library, South Korea (GPKOR) | dataset | soil-science | laboratory | NIR (nm) | 1500 | open | CC-BY-4.0 | medium |
-| [hlf-can](../records/hlf-can.md) | High-latitude forest soil spectral library, northern Canada (HLF_CAN) | dataset | soil-science | laboratory | MIR (cm-1) | 289 | open | CC-BY-4.0 | medium |
+| [gpkor](../records/gpkor.md) | Gyeonggi Province NIR soil spectral library, South Korea (GPKOR) | dataset | soil-science | laboratory | NIR (nm) | 1500 | open | CC-BY-4.0 | high |
+| [hlf-can](../records/hlf-can.md) | High-latitude forest soil spectral library, northern Canada (HLF_CAN) | dataset | soil-science | laboratory | MIR (cm-1) | 289 | open | unknown | medium |
 | [hsdos](../records/hsdos.md) | Hungarian Soil Degradation Observation System spectral library (HSDOS) | dataset | soil-science | laboratory | maintainer-documented visible/near-infrared (nm) | 5490 | open | unknown | medium |
 | [icraf-isric](../records/icraf-isric.md) | ICRAF-ISRIC global VNIR soil spectral library | dataset | soil-science | laboratory | historically inspected OSSL visible/near-infrared selection (nm) | unknown | open | unknown | medium |
 | [infra-art-ftir](../records/infra-art-ftir.md) | INFRA-ART FTIR reference materials | dataset | art-conservation | laboratory | selected FTIR raw reference materials (cm-1) | 1085 | open | CC-BY-NC-4.0 (spectra); CC0-1.0 (metadata) | high |
@@ -35,7 +35,7 @@
 | [mtq](../records/mtq.md) | Martinique NIR soil spectral library (MTQ) | dataset | soil-science | laboratory | NIR (nm) | 98 | open | CC-BY-NC-4.0 | medium |
 | [neospectra-nir](../records/neospectra-nir.md) | NeoSpectra handheld NIR soil spectral dataset | dataset | soil-science | handheld | NIR (nm) | 2106 | open | CC-BY-4.0 | medium |
 | [nvcl](../records/nvcl.md) | National Virtual Core Library (NVCL) | portal | geoscience | other | not stated (nm) | unknown | open | unknown | low |
-| [nz-pinus-mir](../records/nz-pinus-mir.md) | New Zealand Pinus radiata forest soil MIR library | dataset | soil-science | laboratory | MIR (cm-1) | unknown | open | unknown | low |
+| [nz-pinus-mir](../records/nz-pinus-mir.md) | New Zealand Pinus radiata forest soil MIR library | dataset | soil-science | laboratory | MIR (cm-1) | unknown | open | CC-BY-4.0 | medium |
 | [ossl](../records/ossl.md) | Open Soil Spectral Library (OSSL) v1.3 | aggregator | soil-science | laboratory | MIR (cm-1); VNIR (nm); NIR (nm) | 88867 | open | mixed (per source dataset) | medium |
 | [pds-spectra](../records/pds-spectra.md) | NASA PDS Geosciences Node Spectral Library and RELAB | portal | astronomy | laboratory | UV-far-IR (nm) | unknown | open | unknown | low |
 | [pharmaceutical-granules](../records/pharmaceutical-granules.md) | Pharmaceutical granules | dataset | pharma-pat | laboratory | stored near-infrared wavenumber axis (cm-1) | 216 | open | unknown | high |
@@ -48,7 +48,7 @@
 | [sugar-process](../records/sugar-process.md) | Sugar Process | dataset | food-feed-quality | laboratory | fluorescence excitation (nm); fluorescence emission (nm) | 268 | open | unknown | medium |
 | [thailand-homemade-soil-nir](../records/thailand-homemade-soil-nir.md) | Thailand agricultural soil homemade-NIR dataset | dataset | soil-science | laboratory | near-infrared (nm) | 190 | open | CC-BY-4.0 | medium |
 | [usgs-splib-07](../records/usgs-splib-07.md) | USGS Spectral Library | dataset | geoscience | laboratory, field, airborne | provider-reported overall UV/visible/infrared range; individual grids vary (um) | unknown | open | USGS public-domain notice; contributed-data exceptions | medium |
-| [ws-swind](../records/ws-swind.md) | Southwestern India watershed soil spectral library (WS_SWIND) | dataset | soil-science | laboratory | MIR (cm-1) | 189 | open | CC-BY-4.0 | medium |
+| [ws-swind](../records/ws-swind.md) | Southwestern India watershed soil spectral library (WS_SWIND) | dataset | soil-science | laboratory | MIR (cm-1) | 189 | open | unknown | medium |
 
 ## on-request (2)
 
