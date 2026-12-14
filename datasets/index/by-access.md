@@ -2,9 +2,9 @@
 
 # Records by access
 
-41 records.
+42 records.
 
-## open (38)
+## open (39)
 
 | ID | Name | Type | Domains | Platform | Coverage | Count | Access | Licence | Confidence |
 |---|---|---|---|---|---|---|---|---|---|
@@ -38,6 +38,7 @@
 | [nz-pinus-mir](../records/nz-pinus-mir.md) | New Zealand Pinus radiata forest soil MIR library | dataset | soil-science | laboratory | MIR (cm-1) | unknown | open | unknown | low |
 | [ossl](../records/ossl.md) | Open Soil Spectral Library (OSSL) v1.3 | aggregator | soil-science | laboratory | MIR (cm-1); VNIR (nm); NIR (nm) | 88867 | open | mixed (per source dataset) | medium |
 | [pds-spectra](../records/pds-spectra.md) | NASA PDS Geosciences Node Spectral Library and RELAB | portal | astronomy | laboratory | UV-far-IR (nm) | unknown | open | unknown | low |
+| [pharmaceutical-granules](../records/pharmaceutical-granules.md) | Pharmaceutical granules | dataset | pharma-pat | laboratory | stored near-infrared wavenumber axis (cm-1) | 216 | open | unknown | high |
 | [pork-nir-tecator](../records/pork-nir-tecator.md) | Minced pork meat NIR dataset (Tecator) | dataset | food-feed-quality | laboratory | NIR (nm) | 215 | open | Public Domain (Tecator terms) | medium |
 | [relab](../records/relab.md) | RELAB | collection | geoscience, astronomy | laboratory | selected PDS bidirectional reflectance records (nm) | unknown | open | Brown permission notice; commercial-product incorporation restricted | medium |
 | [rruff](../records/rruff.md) | RRUFF | collection | geoscience | laboratory | Raman / infrared (cm-1) | unknown | open | unknown | low |
