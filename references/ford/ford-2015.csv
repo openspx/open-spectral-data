@@ -1,0 +1,49 @@
+code,label,level,parent
+1,Natural sciences,1,
+1.1,Mathematics,2,1
+1.2,Computer and information sciences,2,1
+1.3,Physical sciences,2,1
+1.4,Chemical sciences,2,1
+1.5,Earth and related environmental sciences,2,1
+1.6,Biological sciences,2,1
+1.7,Other natural sciences,2,1
+2,Engineering and technology,1,
+2.1,Civil engineering,2,2
+2.2,"Electrical engineering, electronic engineering, information engineering",2,2
+2.3,Mechanical engineering,2,2
+2.4,Chemical engineering,2,2
+2.5,Materials engineering,2,2
+2.6,Medical engineering,2,2
+2.7,Environmental engineering,2,2
+2.8,Environmental biotechnology,2,2
+2.9,Industrial biotechnology,2,2
+2.10,Nano-technology,2,2
+2.11,Other engineering and technologies,2,2
+3,Medical and health sciences,1,
+3.1,Basic medicine,2,3
+3.2,Clinical medicine,2,3
+3.3,Health sciences,2,3
+3.4,Medical biotechnology,2,3
+3.5,Other medical science,2,3
+4,Agricultural and veterinary sciences,1,
+4.1,"Agriculture, forestry, and fisheries",2,4
+4.2,Animal and dairy science,2,4
+4.3,Veterinary science,2,4
+4.4,Agricultural biotechnology,2,4
+4.5,Other agricultural sciences,2,4
+5,Social sciences,1,
+5.1,Psychology and cognitive sciences,2,5
+5.2,Economics and business,2,5
+5.3,Education,2,5
+5.4,Sociology,2,5
+5.5,Law,2,5
+5.6,Political science,2,5
+5.7,Social and economic geography,2,5
+5.8,Media and communications,2,5
+5.9,Other social sciences,2,5
+6,Humanities and the arts,1,
+6.1,History and archaeology,2,6
+6.2,Languages and literature,2,6
+6.3,"Philosophy, ethics and religion",2,6
+6.4,"Arts (arts, history of arts, performing arts, music)",2,6
+6.5,Other humanities,2,6
